@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" role="img" aria-label="detrics.io">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#eef1f6"/>
+    </linearGradient>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2b6ff9"/>
+      <stop offset="1" stop-color="#e6157a"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="360" fill="url(#bg)"/>
+
+  <!-- Logo round Detrics, centrado (~190px) -->
+  <g transform="translate(545,85) scale(0.1855)">
+    <circle cx="512" cy="512" r="512" fill="#2b6ff9"/>
+    <g transform="translate(112,120) scale(0.78)">
+      <path fill="#ffffff" d="M844.01,260.21c-62.57-50.18-149.08-75.27-259.6-75.27H174.2c-25.8,0-46.72,20.92-46.72,46.72h0c0,25.8,20.92,46.72,46.72,46.72h224.53c25.8,0,46.72,20.92,46.72,46.72h0c0,25.8-20.92,46.72-46.72,46.72h-113.86c-25.8,0-46.72,20.92-46.72,46.72s20.92,46.72,46.72,46.72h109.87c25.8,0,46.72,20.92,46.72,46.72s-20.92,46.72-46.72,46.72h-183.45c-25.8,0-46.72,20.92-46.72,46.72s20.92,46.72,46.72,46.72h140.81c25.8,0,46.72,20.92,46.72,46.72s-20.92,46.72-46.72,46.72H115.27c-25.8,0-46.72,20.92-46.72,46.72s20.92,46.72,46.72,46.72c0,0,493.05-.2,499.63-.2,100.01,0,181.76-31.11,245.29-93.34,63.49-62.26,95.25-142.59,95.25-240.99s-37.17-184.33-111.44-244.33ZM588.24,645.98h-29.81v-274.33h32.65c110.83,0,166.22,44.27,166.22,132.89,0,94.29-56.35,141.44-169.06,141.44Z"/>
+      <circle fill="#ffffff" cx="129.94" cy="415.88" r="46.72"/>
+    </g>
+  </g>
+
+  <!-- detrics.io, esquina inferior derecha, en el gradiente de marca -->
+  <text x="1232" y="326" text-anchor="end" font-family="'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="600" letter-spacing="0.5" fill="url(#brand)">detrics.io</text>
+</svg>

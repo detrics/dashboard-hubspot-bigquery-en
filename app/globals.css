@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+:root {
+  --radius: 0.625rem;
+
+  /* Tema oscuro Detrics. La superficie arranca en Ink (#272D38) del Manual de Marca
+     y baja a un gris azulado para el fondo; la card queda un escalón por encima del
+     fondo, así se separa sin necesidad de sombra. */
+  --background: #171b22;
+  --foreground: #e8ebf0;
+  --card: #1e242e;
+  --card-foreground: #e8ebf0;
+  --popover: #1e242e;
+  --popover-foreground: #e8ebf0;
+
+  /* Azul Detrics: estados activos, foco, links. Color de UI, nunca de serie. */
+  --primary: #2b6ff9;
+  --primary-foreground: #ffffff;
+
+  --secondary: #2a313d;
+  --secondary-foreground: #e8ebf0;
+  --muted: #232a35;
+  --muted-foreground: #95a0b3;
+  --accent: #262d38;
+  --accent-foreground: #e8ebf0;
+  --destructive: #f2555a;
+  --border: #2c333f;
+  --input: #2c333f;
+  --ring: #2b6ff9;
+
+  /* Deltas de los scorecards. Sólo para variación, jamás para series. */
+  --positive: #3ecf8e;
+  --negative: #f2555a;
+
+  /* Series. Validadas con scripts/validate_palette.js del skill dataviz contra la
+     superficie oscura #1e242e: pasan los 5 checks (peor par adyacente ΔE 14.8 protan,
+     31.6 en visión normal). Las versiones más brillantes que probamos fallaban la
+     banda de luminosidad, así que quedan estas. */
+  --chart-1: #f54900;
+  --chart-2: #009689;
+  --chart-3: #7c8cf8;
+  --chart-4: #e8ebf0;
+  --chart-5: #95a0b3;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-positive: var(--positive);
+  --color-negative: var(--negative);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --font-sans: var(--font-jakarta);
+  --font-mono: var(--font-dm-mono);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+  /* Los números del dashboard van en DM Mono con anchos fijos, así las columnas
+     no bailan al cambiar de período. */
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
